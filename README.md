@@ -1,4 +1,15 @@
-# When Attacks Think for Themselves — Reproducibility Code
+# When Attacks Look Automated: Cross-Domain Evaluation of Explainable Automation-Proxy Features for Attack Classification
+
+**The code for the revised paper is in the [`revised_code/`](revised_code/) folder.**
+See [`revised_code/README.md`](revised_code/README.md) for how to run it.
+
+The files in the root folder belong to the original submission
+and are kept for reference only. Features named `ag_` there are
+named `ap_` in the revised version.
+
+---
+
+## Original submission: When Attacks Think for Themselves
 
 Code that reproduces every result and figure in the paper
 *"When Attacks Think for Themselves: Explainable Detection of Autonomous
