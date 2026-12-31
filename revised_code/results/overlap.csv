@@ -1,0 +1,4 @@
+dataset,mean_pairwise,ever_tested
+NSL-KDD,0.2496,0.7629
+Phishing,0.24819999999999998,0.7658
+Spambase,0.24578627280625542,0.7683112366876766

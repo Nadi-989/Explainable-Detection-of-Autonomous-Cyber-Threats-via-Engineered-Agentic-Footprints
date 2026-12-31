@@ -1,0 +1,32 @@
+full 125973 attack% 46.54 missing 0 dups 0 dup ignoring label 16
+{'Normal': 67343, 'DoS': 45927, 'Probe': 11656, 'R2L': 995, 'U2R': 52} {'Normal': 53.46, 'DoS': 36.46, 'Probe': 9.25, 'R2L': 0.79, 'U2R': 0.04} types 22
+sample 10000 attack% 46.78 missing 0 dups 0 dup ignoring label 0
+{'Normal': 5322, 'DoS': 3665, 'Probe': 923, 'R2L': 87, 'U2R': 3} {'Normal': 53.22, 'DoS': 36.65, 'Probe': 9.23, 'R2L': 0.87, 'U2R': 0.03} types 17
+test+ 22544 attack% 56.92 missing 0 dups 0 dup ignoring label 57
+{'Normal': 9711, 'DoS': 7460, 'R2L': 2885, 'Probe': 2421, 'U2R': 67} {'Normal': 43.08, 'DoS': 33.09, 'R2L': 12.8, 'Probe': 10.74, 'U2R': 0.3} types 37
+absent from sample: {'loadmodule': 9, 'multihop': 7, 'phf': 4, 'perl': 3, 'spy': 2}
+chi2 types Power_divergenceResult(statistic=np.float64(6.126133466860571), pvalue=np.float64(0.8648169799106867)) max abs diff pp 0.35
+novel test types ['apache2', 'httptunnel', 'mailbomb', 'mscan', 'named', 'processtable', 'ps', 'saint', 'sendmail', 'snmpgetattack', 'snmpguess', 'sqlattack', 'udpstorm', 'worm', 'xlock', 'xsnoop', 'xterm'] 3750
+phish (10000, 16) pos 5000 neg 5000 50.0 missing 0 exact dup (X,y) 9120 unique X 771 X with both labels 109 rows in conflicting vectors 6382
+  unique after dedupe class {1: 717, 0: 163}
+spam (4601, 57) pos 1813 neg 2788 39.4 missing 0 exact dup (X,y) 391 unique X 4207 X with both labels 3 rows in conflicting vectors 6
+  unique after dedupe class {0: 2531, 1: 1679}
+               legit  phish
+Have_IP        0.000  0.011
+Have_At        0.005  0.040
+URL_Length     1.000  0.547
+URL_Depth      3.327  2.817
+Redirection    0.013  0.014
+https_Domain   0.000  0.000
+TinyURL        0.069  0.111
+Prefix/Suffix  0.005  0.181
+DNS_Record     0.096  0.106
+Web_Traffic    0.885  0.806
+Domain_Age     0.456  0.372
+Domain_End     0.837  0.783
+iFrame         0.063  0.119
+Mouse_Over     0.054  0.079
+Right_Click    1.000  0.999
+Web_Forwards   0.118  0.093
+{'Have_IP': 2, 'Have_At': 2, 'URL_Length': 2, 'URL_Depth': 18, 'Redirection': 2, 'https_Domain': 2, 'TinyURL': 2, 'Prefix/Suffix': 2, 'DNS_Record': 2, 'Web_Traffic': 2, 'Domain_Age': 2, 'Domain_End': 2, 'iFrame': 2, 'Mouse_Over': 2, 'Right_Click': 2, 'Web_Forwards': 2}
+Domain dup 6447

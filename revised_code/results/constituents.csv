@@ -1,0 +1,16 @@
+dataset,feature,auc,best_constituent,auc_const,closest,rho
+NSL-KDD,ap_conn_intensity,0.8172586659006096,count,0.8165686240486344,count,0.987211221728831
+NSL-KDD,ap_priv_escalation,0.4946830687721026,num_root,0.4953148891587012,num_root,0.9082019780206118
+NSL-KDD,ap_persistence,0.5040167589453797,num_compromised,0.5060009079254938,num_compromised,0.9158611088060722
+NSL-KDD,ap_service_fanout,0.8471232450616389,diff_srv_rate,0.8457519980064521,diff_srv_rate,0.9962252487825127
+NSL-KDD,ap_burst_flag,0.7982187806420837,count,0.8165686240486344,count,0.8652609260156819
+NSL-KDD,ap_composite,0.8226297617687693,diff_srv_rate,0.8457519980064521,count,0.9199752734559583
+Phishing,ap_bulk_url,0.5430325,Prefix/Suffix,0.5880000000000001,Domain_Age,0.7922669346349709
+Phishing,ap_page_forwarding,0.5047925,iFrame,0.5283,Web_Forwards,0.8548385019118606
+Phishing,ap_ui_suppression,0.51213766,Mouse_Over,0.5127999999999999,Mouse_Over,0.9951341696995997
+Phishing,ap_composite,0.54165928,Prefix/Suffix,0.5880000000000001,risk_flag_sum,0.7724813424874911
+Spambase,ap_capital_burst,0.7491019149914416,capital_run_length_longest,0.8041625681254704,capital_run_length_longest,0.8962931741110176
+Spambase,ap_capital_volume,0.7622800933161663,capital_run_length_total,0.7622800933161663,capital_run_length_total,1.0
+Spambase,ap_template_density,0.860857856656176,word_freq_free,0.7327284572365533,spammy_words,0.9446408602035881
+Spambase,ap_urgency_chars,0.8719448887003715,char_freq_%21,0.8290461207554874,char_freq_%21,0.9340504274893044
+Spambase,ap_composite,0.9051011307621268,char_freq_%21,0.8290461207554874,spammy_words,0.7832360627132521

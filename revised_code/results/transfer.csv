@@ -1,0 +1,5 @@
+origin,intent,flag
+human,legit,0.10215827338129496
+human,phishing,0.1673728813559322
+llm,legit,0.13636363636363635
+llm,phishing,0.191
