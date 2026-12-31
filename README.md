@@ -11,9 +11,6 @@ Code, stored results and figures for the paper.
 | [`revised_code/figures/`](revised_code/figures/) | Figures 1 to 8 |
 | `nsl_train.csv`, `phishing.csv`, `spambase.csv` | The three benchmark datasets |
 
-The other files in the root folder are an earlier version of the code and its
-outputs. Features named `ag_` there are named `ap_` in `revised_code/`.
-
 ## Datasets
 
 | File | Dataset |
